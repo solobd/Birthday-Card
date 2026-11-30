@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#181020">
+  <meta name="description" content="২০ ডিসেম্বর — রুকাইয়ার জন্য একটা চিঠি, একটা কেক আর একরাশ শুভেচ্ছা।">
+  <title>শুভ জন্মদিন, রুকাইয়া! — Birthday Post</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%232b1936'/%3E%3Cpath d='M24 6Q26 22 42 24Q26 26 24 42Q22 26 6 24Q22 22 24 6Z' fill='%23f8b8d6'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body data-phase="intro">
+  <svg class="svg-library" width="0" height="0" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="icon-spark" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1.5q1.1 9.4 10.5 10.5Q13.1 13.1 12 22.5 10.9 13.1 1.5 12 10.9 10.9 12 1.5Z"/></symbol>
+      <symbol id="icon-heart" viewBox="0 0 24 24"><path d="M20.8 5.8a5 5 0 0 0-7.1 0L12 7.5l-1.7-1.7a5 5 0 0 0-7.1 7.1L12 21l8.8-8.1a5 5 0 0 0 0-7.1Z"/></symbol>
+      <symbol id="icon-calendar" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="3"/><path d="M8 3v4m8-4v4M4 10h16m-10 5h4"/></symbol>
+      <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+      <symbol id="icon-envelope" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="m4 7 8 6 8-6"/></symbol>
+      <symbol id="icon-candle" viewBox="0 0 24 24"><path d="M9 21V12h6v9M6 21h12M12 9c-2 0-2.8-1.7-1.8-3.2L12 3l1.8 2.8C14.8 7.3 14 9 12 9Z"/></symbol>
+      <symbol id="icon-wind" viewBox="0 0 24 24"><path d="M3 8h12a2.5 2.5 0 1 0-2.5-2.5M3 12h16a2.5 2.5 0 1 1-2.5 2.5M3 16h8a2.5 2.5 0 1 1-2.5 2.5"/></symbol>
+      <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+      <symbol id="icon-replay" viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 2 6m-2-6V5m0 6h6"/></symbol>
+      <symbol id="icon-music" viewBox="0 0 24 24"><path d="M9 17V6l11-2v11M9 9l11-2"/><ellipse cx="6" cy="17.5" rx="3" ry="2.5"/><ellipse cx="17" cy="15.5" rx="3" ry="2.5"/></symbol>
+      <radialGradient id="flame-glow" cy="55%">
+        <stop stop-color="#ffbc70" stop-opacity=".66"/>
+        <stop offset="1" stop-color="#ff9d85" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="flame-wax" x2="0" y2="1" gradientUnits="objectBoundingBox">
+        <stop stop-color="#fff7bf"/>
+        <stop offset=".54" stop-color="#ffdd8b"/>
+        <stop offset="1" stop-color="#ff9471"/>
+      </linearGradient>
+      <g id="candle-flame">
+        <ellipse cy="-12" rx="27" ry="28" fill="url(#flame-glow)"/>
+        <path d="M0-27C2-19 8.3-15 7.7-8.5 7.2-3.4 4.1 0 0 0c-4.8 0-8.5-3.5-8-8.4.6-6.5 6-12.3 8-18.6Z" fill="url(#flame-wax)"/>
+        <path d="M.3-14c.9 4.3 3.4 6 3.1 8.9C3.2-2.7 1.9-1 0-1c-2 0-3.7-1.9-3.5-4.3.2-3.2 2.3-5.5 3.8-8.7Z" fill="#fff9de"/>
+      </g>
+      <path id="candle-smoke" d="M0-1c-9-7 10-9 4-17-4-4-10-7-5-13" fill="none" stroke="#e6cef1" stroke-width="1.8" stroke-linecap="round"/>
+    </defs>
+  </svg>
+
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <div class="brand" lang="en">
+        <span class="brand-mark" aria-hidden="true"><svg class="icon"><use href="#icon-spark"/></svg></span>
+        <span>Birthday <em>Post</em></span>
+      </div>
+      <p class="issue-date eyebrow" lang="en">
+        <svg class="icon" aria-hidden="true"><use href="#icon-calendar"/></svg>
+        <time datetime="12-20">20 December</time>
+      </p>
+      <div class="music-dock">
+        <p class="music-notice" id="music-notice" role="status"></p>
+        <button type="button" class="music-button" id="music-toggle" lang="en" aria-pressed="false" data-state="off">
+          <span class="music-icon" aria-hidden="true"><svg class="icon"><use href="#icon-music"/></svg></span>
+          <span>Music <span id="music-label" aria-hidden="true">off</span></span>
+          <span class="music-levels" aria-hidden="true"><i></i><i></i><i></i></span>
+        </button>
+        <audio id="birthdayMusic" src="./birthday.mp3" loop preload="none"></audio>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="greeting">
+      <div class="hero-intro">
+        <p class="eyebrow hero-eyebrow" lang="en"><span></span> For Rukayea Khatun</p>
+        <h1 id="greeting"><span>শুভ জন্মদিন,</span> <span class="hero-name"><span class="name-ink">রুকাইয়া!</span> <span class="sr-only">❤️</span><svg class="greeting-heart" viewBox="0 0 37 34" aria-hidden="true"><path d="M18 31C15.5 29.4 2.4 20.4 2 11.6 1.5 1.5 13.7-.6 18 8.8 22.1.2 34.6 1.1 35 11c.3 8.7-13.2 18.1-17 20Z" fill="currentColor"/><path d="M7 10.4a4.6 4.6 0 0 1 3.3-4.7" fill="none" stroke="#ffe3ee" stroke-width="1.7" stroke-linecap="round"/></svg></span></h1>
+        <p class="hero-subtitle">২০ ডিসেম্বর — আজকের দিনটা শুধু তোর!</p>
+      </div>
+
+      <figure class="stage" aria-labelledby="cake-caption">
+        <svg class="stage-frame" viewBox="0 0 520 520" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="arch-fill" x1="0" y1="0" x2="0" y2="1">
+              <stop stop-color="#382344"/>
+              <stop offset=".58" stop-color="#312039"/>
+              <stop offset="1" stop-color="#24162d"/>
+            </linearGradient>
+            <linearGradient id="arch-trim" x1="0" y1="0" x2="1" y2="1">
+              <stop stop-color="#f1c697" stop-opacity=".54"/>
+              <stop offset=".48" stop-color="#a77fb5" stop-opacity=".17"/>
+              <stop offset="1" stop-color="#f6a8c3" stop-opacity=".5"/>
+            </linearGradient>
+            <radialGradient id="stage-halo">
+              <stop stop-color="#a25691" stop-opacity=".56"/>
+              <stop offset=".53" stop-color="#9a4f89" stop-opacity=".24"/>
+              <stop offset="1" stop-color="#9a4f89" stop-opacity="0"/>
+            </radialGradient>
+            <pattern id="arch-stars" width="57" height="67" patternUnits="userSpaceOnUse">
+              <circle cx="9" cy="17" r="1" fill="#e4b1d8" opacity=".38"/>
+              <circle cx="40" cy="49" r=".75" fill="#fbe2cb" opacity=".4"/>
+              <circle cx="53" cy="8" r=".6" fill="#f1c4df" opacity=".27"/>
+            </pattern>
+            <path id="stage-arch" d="M73 456V230a187 187 0 0 1 374 0v226Z"/>
+            <path id="stage-star" d="M0-12C1-3 3-1 12 0 3 1 1 3 0 12-1 3-3 1-12 0-3-1-1-3 0-12Z"/>
+            <path id="stage-heart" d="M0 9C-3 7-10 1-10-3c0-5 6-7 10-2 4-5 10-3 10 2C10 1 3 7 0 9Z"/>
+          </defs>
+          <path d="M59 470V230a201 201 0 0 1 402 0v240Z" fill="none" stroke="url(#arch-trim)"/>
+          <use href="#stage-arch" fill="url(#arch-fill)" stroke="url(#arch-trim)"/>
+          <use href="#stage-arch" fill="url(#arch-stars)"/>
+          <ellipse cx="260" cy="270" rx="201" ry="195" fill="url(#stage-halo)"/>
+          <g fill="none" stroke="#e4b2d5">
+            <circle cx="260" cy="247" r="131" opacity=".15"/>
+            <circle cx="260" cy="247" r="147" stroke-dasharray="1 6" opacity=".31"/>
+            <path d="M103 278c-31-61 269-151 316-96 48 57-256 167-301 130" opacity=".19"/>
+          </g>
+          <g fill="#f2d3ad">
+            <path d="m260 20 8 8-8 8-8-8Z" fill="#4c304c" stroke="#cb9a87"/>
+            <circle cx="260" cy="28" r="2.2"/>
+            <path d="m59 465 5 5-5 5-5-5Zm402 0 5 5-5 5-5-5Z" opacity=".63"/>
+            <use class="float-one" href="#stage-star" x="117" y="158"/>
+            <use class="float-two" href="#stage-star" x="405" y="230"/>
+            <use href="#stage-star" transform="translate(381 134) scale(.55)" opacity=".82"/>
+            <use href="#stage-star" transform="translate(129 359) scale(.5)" opacity=".77"/>
+            <use href="#stage-star" transform="translate(435 322) scale(.45)"/>
+          </g>
+          <g fill="#f3a9c8">
+            <use class="float-two" href="#stage-heart" x="98" y="266" opacity=".85"/>
+            <use class="float-one" href="#stage-heart" x="422" y="163" opacity=".62"/>
+            <circle cx="124" cy="224" r="2.1" opacity=".65"/>
+            <circle cx="392" cy="298" r="2.6" opacity=".71"/>
+            <circle cx="160" cy="128" r="2" opacity=".57"/>
+            <circle cx="343" cy="117" r="1.7" opacity=".7"/>
+            <path d="m139 294 4.5 7-4.5 2.5-4.3-7Zm263-110-3 8.5-4-1.2 2.7-8.5Z" opacity=".57"/>
+          </g>
+          <g fill="none" stroke="#c3a8ef" stroke-linecap="round" opacity=".54">
+            <path d="M106 321q-9-8-5-15t-6-11m338-35q11 7 6 14t4 11"/>
+            <path d="m158 182 3.7 4.4m220 153 4-3.5m-65-220 3.5 2.8" stroke-width="1.5"/>
+          </g>
+        </svg>
+        <span class="stage-kicker eyebrow" lang="en" aria-hidden="true">Make a wish</span>
+        <div class="cake hero-cake">
+          <img src="./assets/cake.svg" width="480" height="384" alt="গোলাপি আর ল্যাভেন্ডার রঙের দুই তলা জন্মদিনের কেক।">
+          <svg class="candle-layer" viewBox="0 0 480 384" aria-hidden="true">
+            <g transform="translate(188 113)"><use class="flame" href="#candle-flame"/><use class="smoke" href="#candle-smoke"/></g>
+            <g transform="translate(214 93)"><use class="flame" href="#candle-flame"/><use class="smoke" href="#candle-smoke"/></g>
+            <g transform="translate(240 75)"><use class="flame" href="#candle-flame"/><use class="smoke" href="#candle-smoke"/></g>
+            <g transform="translate(266 93)"><use class="flame" href="#candle-flame"/><use class="smoke" href="#candle-smoke"/></g>
+            <g transform="translate(292 113)"><use class="flame" href="#candle-flame"/><use class="smoke" href="#candle-smoke"/></g>
+          </svg>
+        </div>
+        <div class="date-seal" lang="en" aria-hidden="true"><strong>20</strong><span>DEC</span></div>
+        <figcaption class="stage-caption eyebrow" id="cake-caption" lang="en">Fig. 01 <span></span> The birthday cake</figcaption>
+      </figure>
+
+      <div class="hero-actions">
+        <button type="button" class="button button-primary" id="open-surprise" aria-controls="surprise" aria-expanded="false">
+          <span>তোর জন্য একটা সারপ্রাইজ আছে ✨</span>
+          <svg class="icon button-arrow" aria-hidden="true"><use href="#icon-arrow"/></svg>
+        </button>
+        <p class="hero-note"><svg class="icon" aria-hidden="true"><use href="#icon-envelope"/></svg> তোর নামেই লেখা। খুলে দেখ!</p>
+      </div>
+    </section>
+
+    <ol class="keepsake-index wrap" aria-label="সারপ্রাইজে যা আছে">
+      <li><span class="index-number" aria-hidden="true">01</span><span class="index-icon" aria-hidden="true"><svg class="icon"><use href="#icon-envelope"/></svg></span><span>একটা চিঠি</span></li>
+      <li><span class="index-number" aria-hidden="true">02</span><span class="index-icon" aria-hidden="true"><svg class="icon"><use href="#icon-candle"/></svg></span><span>একটা ইচ্ছে</span></li>
+      <li><span class="index-number" aria-hidden="true">03</span><span class="index-icon" aria-hidden="true"><svg class="icon"><use href="#icon-heart"/></svg></span><span>একটা শুভেচ্ছা</span></li>
+    </ol>
+
+    <div class="surprise wrap" id="surprise" hidden>
+      <div class="surprise-grid">
+        <article class="letter" id="letter" aria-labelledby="letter-heading">
+          <div class="letter-top">
+            <p class="eyebrow letter-address" lang="en"><span>01 / A birthday letter</span><span>To Rukayea &middot; 20 Dec</span></p>
+            <span class="letter-stamp" aria-hidden="true"><svg class="icon"><use href="#icon-heart"/></svg></span>
+          </div>
+          <h2 id="letter-heading" tabindex="-1">শুভ জন্মদিন, পাগলি! <span class="letter-heart">❤️</span></h2>
+          <p>২০ ডিসেম্বর এলেই মনে হয়, ক্যালেন্ডারের ওই ঘরটায় একটা ছোট্ট তারা এঁকে রাখা উচিত। কারণ দিনটা তোর, আর তুই পাশে থাকলে সবচেয়ে সাধারণ দিনটাও গল্প করার মতো হয়ে যায়।</p>
+          <p>তোর জীবনের প্রতিটা দিন হাসি, আনন্দ আর সুন্দর মুহূর্তে ভরে উঠুক। তুই সবসময় এমনই হাসিখুশি থাকিস। তোর সব স্বপ্ন একে একে পূরণ হোক।</p>
+          <p>কোনো দিন মন খারাপ হলে মনে রাখিস, তোর কথা শোনার জন্য আমি আছি। আর আজকে কেকের সবচেয়ে বড় টুকরোটা তুই নিস। আজ ভাগাভাগির নিয়ম নেই!</p>
+          <p class="letter-signature">ইতি,<br><strong>তোর সেই বন্ধু</strong></p>
+          <button class="letter-next" id="go-to-cake" type="button">এবার কেকের পালা <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></button>
+        </article>
+
+        <section class="wish-card" id="wish-card" aria-labelledby="wish-heading">
+          <p class="eyebrow section-label" lang="en">02 / Make a wish</p>
+          <h2 id="wish-heading" tabindex="-1">মনে মনে একটা ইচ্ছে কর</h2>
+          <div class="cake wish-cake" aria-hidden="true">
+            <img src="./assets/cake.svg" width="480" height="384" alt="">
+            <svg class="candle-layer" viewBox="0 0 480 384" aria-hidden="true">
+              <g transform="translate(188 113)"><use class="flame" href="#candle-flame"/><use class="smoke" href="#candle-smoke"/></g>
+              <g transform="translate(214 93)"><use class="flame" href="#candle-flame"/><use class="smoke" href="#candle-smoke"/></g>
+              <g transform="translate(240 75)"><use class="flame" href="#candle-flame"/><use class="smoke" href="#candle-smoke"/></g>
+              <g transform="translate(266 93)"><use class="flame" href="#candle-flame"/><use class="smoke" href="#candle-smoke"/></g>
+              <g transform="translate(292 113)"><use class="flame" href="#candle-flame"/><use class="smoke" href="#candle-smoke"/></g>
+            </svg>
+          </div>
+          <p class="wish-hint" id="wish-hint">ইচ্ছে করা হলে মোমবাতিগুলো নিভিয়ে দে।</p>
+          <button class="button button-primary" id="blow-candles" type="button" aria-controls="final-wish" aria-expanded="false">
+            <svg class="icon" aria-hidden="true"><use href="#icon-wind"/></svg>
+            <span id="candle-label">মোমবাতি নিভিয়ে দে</span>
+          </button>
+        </section>
+      </div>
+
+      <section class="final-wish" id="final-wish" aria-labelledby="final-heading" hidden>
+        <div class="final-emblem" aria-hidden="true"><svg class="icon"><use href="#icon-heart"/></svg></div>
+        <p class="eyebrow section-label" lang="en">03 / One last wish</p>
+        <h2 id="final-heading" tabindex="-1">ইচ্ছেটা যত্নে রাখিস ✨</h2>
+        <p>তোর জীবনে আসুক অনেক সুন্দর সময়, নতুন স্বপ্ন আর অসংখ্য আনন্দের মুহূর্ত।</p>
+        <p class="final-signoff">ভালো থাকিস, পাগলি! আজকের দিনটা তোর মতোই সুন্দর হোক।</p>
+        <button class="button button-quiet" id="replay" type="button">
+          <svg class="icon" aria-hidden="true"><use href="#icon-replay"/></svg> আবার শুরু থেকে
+        </button>
+      </section>
+
+      <section class="memories" id="memories" aria-labelledby="memories-heading" hidden>
+        <p class="eyebrow section-label" lang="en">The photo album</p>
+        <h2 id="memories-heading">কিছু প্রিয় মুহূর্ত</h2>
+        <div class="photo-grid" id="photo-grid"></div>
+      </section>
+    </div>
+
+    <noscript><p class="wrap no-script">সারপ্রাইজটা খুলতে ব্রাউজারে জাভাস্ক্রিপ্ট চালু কর।</p></noscript>
+  </main>
+
+  <footer class="site-footer wrap">
+    <p><svg class="icon" aria-hidden="true"><use href="#icon-heart"/></svg> রুকাইয়ার জন্য, মন থেকে।</p>
+    <p class="eyebrow" lang="en">The birthday edition <span>&middot;</span> 20.12</p>
+  </footer>
+
+  <div id="confetti" class="confetti" aria-hidden="true"></div>
+</body>
+</html>
